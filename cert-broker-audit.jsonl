@@ -4,5 +4,11 @@
     "action": "claim",
     "slug": "hub1",
     "result": "ok"
+  },
+  {
+    "ts": "2026-12-02T14:21:20.322Z",
+    "action": "issue",
+    "slug": "alder-creek",
+    "result": "forbidden-bad-secret"
   }
 ]
